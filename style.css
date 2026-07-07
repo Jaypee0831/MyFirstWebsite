@@ -1560,3 +1560,24 @@ left:11px;
     visibility:hidden;
 
 }
+
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.contact-info {
+    max-width: 600px;
+}
+
+.contact-info h3 {
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin: 12px 0;
+    line-height: 1.8;
+}
