@@ -6,536 +6,316 @@
     <title>John Paul Barbosa | Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
-
-    <!-- Google Font -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
     <!-- ================= PRELOADER ================= -->
-
-<div id="preloader">
-
-    <div class="loader">
-
-        <div class="loader-circle"></div>
-
-        <h2>Please Wait!</h2>
-
-        <p>Loading Portfolio...</p>
-
+    <div id="preloader">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <h2>Please Wait!</h2>
+            <p>Loading Portfolio...</p>
+        </div>
     </div>
-
-</div>
 
     <!-- ================= NAVIGATION ================= -->
-
-    <nav class="navbar">
-
-    <div class="logo">
-        Welcome!
-    </div>
-
-    <!-- Hamburger -->
-
-    <div class="hamburger">
-
-        <span></span>
-        <span></span>
-        <span></span>
-
-    </div>
-
-    <ul class="nav-links">
-
-        <li><a href="#home">Home</a></li>
-
-        <li><a href="#about">About</a></li>
-
-        <li><a href="#skills">Skills</a></li>
-
-        <li><a href="#projects">Projects</a></li>
-
-        <li><a href="#contact">Contact</a></li>
-
-    </ul>
-
-    </nav>
-
-
-
-
-
-    <!-- ================= HERO SECTION ================= -->
-
-    <section id="home" class="hero">
-
-        <div class="hero-text">
-
-            <h3>Hello, I'm</h3>
-
-            <h1>John Paul Barbosa</h1>
-
-            <h2>
-                <span id="typing"></span>
-            </h2>
-
-            <p>
-                Third-Year BSIT student passionate about creating modern,
-                responsive, and interactive websites.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#" class="btn">
-                    Download CV
-                </a>
-
-                <a href="#contact" class="btn btn-outline">
-                    Contact Me
-                </a>
-
-            </div>
-
-        </div>
-
-        <div class="hero-image">
-            <img src="porfolio_profile.jpeg" alt="Profile Picture">
-    </div>
-
-    </section>
-
-            <!-- ================= STATS ================= -->
-
-        
-            <section id="stats">
-
-    <div class="stats-container">
-
-        <div class="stat-card">
-
-            <h2 class="counter" data-target="1">0</h2>
-
-            <p>Completed Project</p>
-
-        </div>
-
-        <div class="stat-card">
-
-            <h2 class="counter" data-target="6">0</h2>
-
-            <p>Tech Stack</p>
-
-        </div>
-
-        <div class="stat-card">
-
-            <h2 class="counter" data-target="3">0</h2>
-
-            <p>Seminars Attended</p>
-
-        </div>
-
-        <div class="stat-card">
-
-            <h2 class="counter" data-target="3">0</h2>
-
-            <p>Years in College</p>
-
-        </div>
-
-     </div>
-
-            </section>
-
-    <!-- ================= ABOUT ================= -->
-
-    <section id="about">
-
-        <h2 class="section-title">About Me</h2>
-
-        <div class="about-container">
-
-            <p>
-
-                I am a third-year Bachelor of Science in Information Technology
-                student at Batangas State University.
-
-                I enjoy designing modern user interfaces and developing
-                responsive websites using HTML, CSS, JavaScript, PHP,
-                and MySQL.
-
-                My goal is to become a professional Front-End Developer
-                and Web Designer while continuously improving my skills.
-
-            </p>
-
-        </div>
-
-    </section>
-
-
-
-
-
-    <!-- ================= SKILLS ================= -->
-
-    <section id="skills">
-
-        <h2 class="section-title">
-
-            Programming Skills
-
-        </h2>
-
-        <div class="skills-grid">
-
-            <div class="card">
-
-                <h3>HTML</h3>
+    <header class="navbar">
+        <a href="#home" class="logo">Welcome!</a>
+
+        <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" type="button">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#timeline">Experience</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </header>
+
+    <main>
+        <!-- ================= HERO ================= -->
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <h3>Hello, I'm</h3>
+                <h1>John Paul Barbosa</h1>
+
+                <h2><span id="typing"></span></h2>
 
                 <p>
-                    Builds the structure of a webpage.
+                    Third-Year BSIT student passionate about creating modern,
+                    responsive, and interactive websites.
                 </p>
 
+                <div class="hero-buttons">
+                    <a href="#" class="btn">Download CV</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
             </div>
 
-            <div class="card">
-
-                <h3>CSS</h3>
-
-                <p>
-                    Styles layouts, colors, fonts,
-                    spacing, and animations.
-                </p>
-
+            <div class="hero-image">
+                <img src="porfolio_profile.jpeg" alt="John Paul Barbosa profile picture">
             </div>
-
-            <div class="card">
-
-                <h3>JavaScript</h3>
-
-                <p>
-                    Adds interactivity and dynamic
-                    functionality.
-                </p>
-
-            </div>
-
-            <div class="card">
-
-                <h3>PHP</h3>
-
-                <p>
-                    Handles server-side logic and
-                    web application functionality.
-                </p>
-
-            </div>
-
-            <div class="card">
-
-                <h3>MySQL</h3>
-
-                <p>
-                    Stores and manages application data.
-                </p>
-
-            </div>
-
-            <div class="card">
-
-                <h3>XAMPP</h3>
-
-                <p>
-                    Local development environment
-                    for PHP and MySQL.
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-<!-- ================= TIMELINE ================= -->
-
-<section id="timeline">
-
-    <h2 class="section-title">Education & Experience</h2>
-
-    <div class="timeline">
-
-        <div class="timeline-item left">
-
-            <div class="timeline-content">
-
-                <h3>2023 - Present</h3>
-
-                <h4>Batangas State University</h4>
-
-                <p>
-                    Bachelor of Science in Information Technology
-                    Currently a Third-Year Student.
-                </p>
-
-            </div>
-
-        </div>
-
-        <div class="timeline-item right">
-
-            <div class="timeline-content">
-
-                <h3>2026</h3>
-
-                <h4>Staycation Booking Management System</h4>
-
-                <p>
-                    Developed a web-based booking management system
-                    using HTML, CSS, JavaScript, PHP, and MySQL.
-                </p>
-
-            </div>
-
-        </div>
-
-        <div class="timeline-item left">
-
-            <div class="timeline-content">
-
-                <h3>2026</h3>
-
-                <h4>Programming Seminars</h4>
-
-                <p>
-                    Participated in IT seminars focused on web
-                    development, software engineering, and
-                    professional growth.
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ================= CERTIFICATES ================= -->
-
-<section id="certificates">
-
-    <h2 class="section-title">
-        Certificates & Seminars
-    </h2>
-
-    <div class="certificate-grid">
-
-        <div class="certificate-card">
-
-            <img src="11.jpg" alt="Certificate 1">
-
-            <div class="certificate-content">
-
-                <h3>JPCS National Certificate of Membership (AY 2025-2026)</h3>
-
-                <p>
-                    Recognized as a member of the Junior Philippine Computer Society,
-                    demonstrating commitment to professional development in the IT field.
-
-                <span>2026</span>
-
-            </div>
-
-        </div>
-
-        <div class="certificate-card">
-
-            <img src="12.png" alt="Certificate 2">
-
-            <div class="certificate-content">
-
-                <h3>Certificate of Appreciation – Malwareness Seminar</h3>
-
-                <p>
-                    Attended a seminar on cybersecurity awareness,
-                    learning best practices for online safety and
-                    data protection.
-
-                <span>2026</span>
-
-            </div>
-
-        </div>
-
-        <div class="certificate-card">
-
-            <img src="19.png" alt="Certificate 3">
-
-            <div class="certificate-content">
-
-                <h3>E-Certificate – CTRL + ALT + DELETE Anxiety Seminar</h3>
-
-                <p>
-                    Participated in a seminar addressing mental health
-                    and stress management for IT professionals.
-
-                <span>2026</span>
-
-            </div>
-
-        </div>
-
-    </div>
-</section>
-
-    <!-- ================= PROJECTS ================= -->
-
-    <section id="projects">
-
-    <h2 class="section-title">Featured Projects</h2>
-
-    <div class="project-grid">
-
-        <!-- Project 1 -->
-
-<div class="project-card">
-
-    <!-- Slider -->
-    <div class="slider">
-
-        <img class="slide active"
-            src="sbms1.jpg"
-            alt="Dashboard">
-
-        <img class="slide"
-            src="sbms2.jpg"
-            alt="Room Types">
-
-        <img class="slide"
-            src="sbms3.jpg"
-            alt="Booking Page">
-
-        <img class="slide"
-            src="sbms4.jpg"
-            alt="Booking Page">
-
-        <button class="prev">&#10094;</button>
-        <button class="next">&#10095;</button>
-
-        <br>
-
-    </div>
-                <h3>Staycation Booking System</h3>
-               <p>
-
-    A web-based Staycation Booking Management System
-    developed to simplify online reservations and
-    accommodation management. The system allows customers
-    to browse available rooms, make reservations, and
-    track booking status, while administrators manage
-    rooms, customers, and reservations through an
-    intuitive dashboard.
-
-</p>
-<br>
-<h3>Key Features</h3>
-
-<ul class="feature-list">
-
-    <li>✔ User Authentication</li>
-
-    <li>✔ Online Room Reservation</li>
-
-    <li>✔ Admin Dashboard</li>
-
-    <li>✔ Booking Management</li>
-
-    <li>✔ Customer Management</li>
-
-    <li>✔ Reservation Status Tracking</li>
-
-</ul>
-
-                <div class="tech-tags">
-
-                    <span>HTML</span>
-
-                    <span>CSS</span>
-
-                    <span>JavaScript</span>
-
-                    <span>PHP</span>
-
-                    <span>MySQL</span>
-
+        </section>
+
+        <!-- ================= STATS ================= -->
+        <section id="stats" class="stats-section">
+            <div class="stats-container">
+                <div class="stat-card">
+                    <h2 class="counter" data-target="1">0</h2>
+                    <p>Completed Project</p>
                 </div>
 
-                <div class="project-buttons">
-                  <a href="https://github.com/Jaypee0831" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
-                   GitHub
-                  </a>
+                <div class="stat-card">
+                    <h2 class="counter" data-target="6">0</h2>
+                    <p>Tech Stack</p>
                 </div>
 
+                <div class="stat-card">
+                    <h2 class="counter" data-target="3">0</h2>
+                    <p>Seminars Attended</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2 class="counter" data-target="3">0</h2>
+                    <p>Years in College</p>
+                </div>
             </div>
+        </section>
 
-        </div>
+        <!-- ================= ABOUT ================= -->
+        <section id="about">
+            <h2 class="section-title">About Me</h2>
 
-    <!-- ================= CONTACT ================= -->
+            <div class="about-container">
+                <p>
+                    I am a third-year Bachelor of Science in Information Technology
+                    student at Batangas State University. I enjoy designing modern
+                    user interfaces and developing responsive websites using HTML,
+                    CSS, JavaScript, PHP, and MySQL. My goal is to become a
+                    professional Front-End Developer and Web Designer while
+                    continuously improving my skills.
+                </p>
+            </div>
+        </section>
 
-   <section id="contact">
+        <!-- ================= SKILLS ================= -->
+        <section id="skills">
+            <h2 class="section-title">Programming Skills</h2>
 
-    <h2 class="section-title">Contact Me</h2>
+            <div class="skills-grid">
+                <div class="card">
+                    <h3>HTML</h3>
+                    <p>Builds the structure of a webpage.</p>
+                </div>
 
-    <div class="contact-wrapper">
+                <div class="card">
+                    <h3>CSS</h3>
+                    <p>Styles layouts, colors, fonts, spacing, and animations.</p>
+                </div>
 
-        <!-- Contact Information -->
+                <div class="card">
+                    <h3>JavaScript</h3>
+                    <p>Adds interactivity and dynamic functionality.</p>
+                </div>
 
-        <section id="contact">
+                <div class="card">
+                    <h3>PHP</h3>
+                    <p>Handles server-side logic and web application functionality.</p>
+                </div>
 
-    <div class="contact-container">
+                <div class="card">
+                    <h3>MySQL</h3>
+                    <p>Stores and manages application data.</p>
+                </div>
 
-        <div class="contact-info">
+                <div class="card">
+                    <h3>XAMPP</h3>
+                    <p>Provides a local development environment for PHP and MySQL.</p>
+                </div>
+            </div>
+        </section>
 
-            <h3>Let's Work Together</h3>
+        <!-- ================= TIMELINE ================= -->
+        <section id="timeline">
+            <h2 class="section-title">Education &amp; Experience</h2>
 
-            <p>
-                I'm always interested in internship opportunities,
-                freelance work, and collaborative projects.
-                Feel free to contact me anytime.
-            </p>
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>2023 - Present</h3>
+                        <h4>Batangas State University</h4>
+                        <p>
+                            Bachelor of Science in Information Technology.
+                            Currently a Third-Year Student.
+                        </p>
+                    </div>
+                </div>
 
-            <p>📧 johnpaulbarbosa831@gmail.com</p>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>2026</h3>
+                        <h4>Staycation Booking Management System</h4>
+                        <p>
+                            Developed a web-based booking management system using
+                            HTML, CSS, JavaScript, PHP, and MySQL.
+                        </p>
+                    </div>
+                </div>
 
-            <p>📱 0991-479-6135</p>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>2026</h3>
+                        <h4>Programming Seminars</h4>
+                        <p>
+                            Participated in IT seminars focused on web development,
+                            software engineering, and professional growth.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-            <p>📍 Sto. Tomas, Batangas</p>
+        <!-- ================= CERTIFICATES ================= -->
+        <section id="certificates">
+            <h2 class="section-title">Certificates &amp; Seminars</h2>
 
-        </div>
+            <div class="certificate-grid">
+                <div class="certificate-card">
+                    <img src="11.jpg" alt="JPCS National Certificate of Membership">
+                    <div class="certificate-content">
+                        <h3>JPCS National Certificate of Membership (AY 2025-2026)</h3>
+                        <p>
+                            Recognized as a member of the Junior Philippine Computer
+                            Society, demonstrating commitment to professional development
+                            in the IT field.
+                        </p>
+                        <span>2026</span>
+                    </div>
+                </div>
 
+                <div class="certificate-card">
+                    <img src="12.png" alt="Certificate of Appreciation - Malwareness Seminar">
+                    <div class="certificate-content">
+                        <h3>Certificate of Appreciation – Malwareness Seminar</h3>
+                        <p>
+                            Attended a seminar on cybersecurity awareness, learning
+                            best practices for online safety and data protection.
+                        </p>
+                        <span>2026</span>
+                    </div>
+                </div>
+
+                <div class="certificate-card">
+                    <img src="19.png" alt="CTRL ALT DELETE Anxiety Seminar certificate">
+                    <div class="certificate-content">
+                        <h3>E-Certificate – CTRL + ALT + DELETE Anxiety Seminar</h3>
+                        <p>
+                            Participated in a seminar addressing stress management
+                            and well-being for IT professionals.
+                        </p>
+                        <span>2026</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PROJECTS ================= -->
+        <section id="projects">
+            <h2 class="section-title">Featured Projects</h2>
+
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="slider">
+                        <img class="slide active" src="sbms1.jpg" alt="Staycation system dashboard">
+                        <img class="slide" src="sbms2.jpg" alt="Staycation system room types">
+                        <img class="slide" src="sbms3.jpg" alt="Staycation system booking page">
+                        <img class="slide" src="sbms4.jpg" alt="Staycation system booking interface">
+
+                        <button class="prev" type="button" aria-label="Previous project image">&#10094;</button>
+                        <button class="next" type="button" aria-label="Next project image">&#10095;</button>
+                    </div>
+
+                    <div class="project-content">
+                        <h3>Staycation Booking System</h3>
+
+                        <p>
+                            A web-based Staycation Booking Management System developed
+                            to simplify online reservations and accommodation management.
+                            The system allows customers to browse available rooms, make
+                            reservations, and track booking status, while administrators
+                            manage rooms, customers, and reservations through an intuitive
+                            dashboard.
+                        </p>
+
+                        <h4>Key Features</h4>
+
+                        <ul class="feature-list">
+                            <li>✔ User Authentication</li>
+                            <li>✔ Online Room Reservation</li>
+                            <li>✔ Admin Dashboard</li>
+                            <li>✔ Booking Management</li>
+                            <li>✔ Customer Management</li>
+                            <li>✔ Reservation Status Tracking</li>
+                        </ul>
+
+                        <div class="tech-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                        </div>
+
+                        <div class="project-buttons">
+                            <a href="https://github.com/Jaypee0831"
+                               class="btn btn-outline"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+       
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Let's Work Together.</h3>
+                    <p>
+                        I'm always interested in internship opportunities, freelance
+                        work, and collaborative projects. Feel free to contact me anytime.
+                    </p>
+
+                    <div class="contact-details">
+                        <p>📧 johnpaulbarbosa831@gmail.com</p>
+                        <p>📱 0991-479-6135</p>
+                        <p>📍 Brgy. San Vicente, Sto. Tomas, Batangas</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= LIGHTBOX ================= -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button class="close-lightbox" type="button" aria-label="Close image viewer">&times;</button>
+        <button class="lightbox-prev" type="button" aria-label="Previous image">&#10094;</button>
+        <img id="lightbox-img" src="" alt="">
+        <button class="lightbox-next" type="button" aria-label="Next image">&#10095;</button>
+        <p id="lightbox-caption"></p>
     </div>
 
-</section>
-
-
-<!-- ================= IMAGE LIGHTBOX ================= -->
-
-<div id="lightbox" class="lightbox">
-
-    <span class="close-lightbox">&times;</span>
-
-    <button class="lightbox-prev">&#10094;</button>
-
-    <img id="lightbox-img" src="" alt="">
-
-    <button class="lightbox-next">&#10095;</button>
-
-    <p id="lightbox-caption"></p>
-
-</div>
     <script src="script.js"></script>
-
 </body>
 </html>
